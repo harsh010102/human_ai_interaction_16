@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Research Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>LLM Research Tracker</h1>
+    
+    <div id="setupPrompt" class="setup-prompt" hidden>
+      <p>Please set up your project first.</p>
+      <button id="setupBtn" class="primary">Go to Setup</button>
+    </div>
+
+    <div id="mainContent" hidden>
+      <div class="section">
+        <h2>Checklist</h2>
+        <div id="checklist" class="checklist"></div>
+      </div>
+
+      <div class="section">
+        <h2>Add Change</h2>
+        <label for="changeType">Change Type</label>
+        <select id="changeType">
+          <option value="prompt">Prompt Change</option>
+          <option value="temperature">Temperature Setting</option>
+          <option value="model">Model Change</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="changeDescription">Description</label>
+        <textarea id="changeDescription" rows="3" placeholder="Describe the change you made..."></textarea>
+
+        <label for="checklistItem">Add to Checklist</label>
+        <input type="text" id="checklistItem" placeholder="Optional: Add a new checklist item">
+
+        <button id="addChangeBtn" class="primary">Record Change</button>
+      </div>
+
+      <div class="links">
+        <a id="openDashboard" href="#">Open Dashboard</a>
+      </div>
+      <div id="status" class="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+

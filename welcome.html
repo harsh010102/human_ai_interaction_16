@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome - LLM Research Tracker</title>
+  <link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+  <div class="container">
+    <div class="welcome-content">
+      <h1>Welcome to LLM Research Tracker</h1>
+      <p class="subtitle">Set up your research project to get started with tracking your LLM experiments</p>
+      
+      <div class="form-section">
+        <label for="projectDescription">Project Description</label>
+        <textarea 
+          id="projectDescription" 
+          rows="6" 
+          placeholder="Describe your research project and how you plan to use LLMs. For example: 'I'm researching how different prompt engineering techniques affect LLM responses for academic writing assistance. I'll be testing various models, temperatures, and prompt structures.'"
+        ></textarea>
+        <div class="hint">This description will be used to generate a personalized checklist for tracking your LLM experiments.</div>
+      </div>
+
+      <div class="form-section">
+        <label for="apiKey">OpenRouter API Key (Optional)</label>
+        <input 
+          type="password" 
+          id="apiKey" 
+          placeholder="Enter your OpenRouter API key"
+        >
+        <div class="hint">If you don't have an API key, you can still use the extension manually. Get one at <a href="https://openrouter.ai" target="_blank">openrouter.ai</a></div>
+      </div>
+
+      <button id="generateBtn" class="primary">Generate Checklist & Start</button>
+      <div id="status" class="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="welcome.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Research Tracker - Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>LLM Research Tracker</h1>
+    <div class="actions">
+      <button id="setupBtn" title="Setup">Setup</button>
+      <button id="refreshBtn" title="Refresh">Refresh</button>
+      <button id="clearAllBtn" class="danger" title="Clear all">Clear All</button>
+    </div>
+  </header>
+
+  <main class="content">
+    <div id="setupPrompt" class="empty" hidden>
+      <p>Please set up your project first.</p>
+      <button id="setupBtn2" class="primary">Go to Setup</button>
+    </div>
+
+    <div id="projectInfo" class="project-info" hidden>
+      <h2>Project Description</h2>
+      <p id="projectDescription"></p>
+    </div>
+
+    <div id="timelineSection" hidden>
+      <h2>Timeline of Changes</h2>
+      <div id="timeline" class="timeline"></div>
+    </div>
+
+    <div id="empty" class="empty">No changes recorded yet. Add changes from the popup.</div>
+  </main>
+
+  <footer class="footer">
+    <span>Use the toolbar icon to open the popup and record changes.</span>
+  </footer>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
+

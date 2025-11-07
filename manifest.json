@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "LLM Research Tracker",
+  "version": "2.0.0",
+  "description": "Track and benchmark LLM usage in research projects with dynamic checklists and timeline visualization.",
+  "action": {
+    "default_title": "LLM Research Tracker",
+    "default_popup": "popup.html"
+  },
+  "options_page": "dashboard.html",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://openrouter.ai/*"
+  ]
+}
+
+
